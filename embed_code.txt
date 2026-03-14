@@ -1,0 +1,9 @@
+Video URL:
+https://aryuio.github.io/player/?list=https://raw.githubusercontent.com/aryuio/3d3b5b3a7bb2a890/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://aryuio.github.io/player/?list=https://raw.githubusercontent.com/aryuio/3d3b5b3a7bb2a890/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (SDH): https://user-images.lasyhost.tech/subtitles/5325df1ac9d6442340052e498da857a0.ass
+  - hin (Forced): https://user-images.lasyhost.tech/subtitles/a55eccfcb7949d0d58917f604111aaf7.ass
